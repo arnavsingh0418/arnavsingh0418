@@ -69,7 +69,7 @@
     <td><a href="https://github.com/silexlabs/Silex/pull/1930"><b>silexlabs/Silex #1930</b></a><br/>Load the selected weights on the published website</td>
     <td>Bug fix</td>
     <td><b>Merged</b></td>
-    <td align="right">3.0k★</td>
+    <td align="right">3.1k★</td>
   </tr>
 </table>
 <sub>Ranked by impact and updated automatically from GitHub every few hours.</sub>
